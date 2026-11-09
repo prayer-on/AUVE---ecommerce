@@ -56,8 +56,9 @@ function ComingSoon({ onUnlock, showPasswordField }: { onUnlock: () => void; sho
   return (
     <div className="launch-lockdown-wrapper">
       <div className="launch-box">
-        <header className="launch-header">
-        </header>
+          <h1>
+            AUVE
+          </h1>
 
         <main className="launch-content">
           <form onSubmit={handleSubmit} className="launch-form">
@@ -71,7 +72,7 @@ function ComingSoon({ onUnlock, showPasswordField }: { onUnlock: () => void; sho
             
             <input 
               type="tel" 
-              placeholder="PHONE NUMBER (+49) ..." 
+              placeholder="PHONE NUMBER (+31) ..." 
               value={phone} 
               onChange={(e) => setPhone(e.target.value)} 
               required={!isUnlockAction}

@@ -289,45 +289,25 @@ img {
 /* COMING SOON */
 
 .launch-lockdown-wrapper {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 85vh;
-    background-color: #000000;
-    z-index: 99999; 
     display: flex;
     justify-content: center;
-    align-items: center;
-    padding: 20px;
-    box-sizing: border-box;
-    color: $second-color;
-    font-family: Arial, sans-serif;
 
     .launch-box {
         max-width: 600px;
         width: 100%;
         display: flex;
         flex-direction: column;
-        align-items: center;
-    }
-
-    .launch-header {
-        display: flex;
         justify-content: center;
         align-items: center;
-        position: relative;
-        width: 100%;
-        height: 100%;
-        margin-bottom: 9rem;
-       
+        height: 90vh;
 
-        img {
-            width: 13rem;
-            position: absolute;
-            top: -1.5rem;
-           
-        }
+    h1 {
+        font-family: $third-font;
+        margin-bottom: 50px;
+        font-weight: 650;
+        font-size: 3vw;
+        font-style: italic;
+    }
     }
 
     .launch-content {
@@ -340,16 +320,16 @@ img {
     .launch-form {
         display: flex;
         flex-direction: column;
-        gap: 15px 0;
+        gap: 25px 0;
         width: 100%;
         align-items: center;
 
         input {
             width: 100%;
-            height: 48px;
+            height: 40px;
             background-color: $main-color;
             border: 1px solid $second-color;
-            border-radius: 25px;
+            border-radius: 3px;
             padding: 5px 20px;
             color: $second-color;
             font-size: 10px;
@@ -368,20 +348,20 @@ img {
         }
 
         button {
-            height: 35px;
-            max-width: 110px;
+            height: 30px;
+            max-width: 120px;
             width: 100%;
             background-color: $main-color;
             color: $second-color;
             border: 1px solid $second-color;
-            border-radius: 20px;
+            border-radius: 4px;
             font-size: 10.5px;
             font-weight: 600;
             letter-spacing: 0.5px;
             font-family: $main-font;
             text-transform: uppercase;
             cursor: pointer;
-            transition: all 0.2s ease-in-out;
+            transition: all 0.3s ease-in-out;
             margin-bottom: 2rem;
 
             &:hover {
@@ -410,7 +390,7 @@ img {
     .launch-footer {
         border-top: 0.75px solid rgb(43, 43, 43);
         padding-top: 10px;
-        color: $third-color;
+        color: $second-color;
         text-align: center;
 
     span {
